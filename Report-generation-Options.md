@@ -32,5 +32,41 @@ Use each of these drop-downs to further filter the results.
 ![image](https://user-images.githubusercontent.com/2685585/234895366-ded3b4c0-0712-41e8-97d6-1d3242cdb734.png)
 
 ## Sort & Specify Results
+Use this section of the report to identify the information to be displayed, the timeframe granularity in which the report outputs and the method(s) with which the generated report is to be output.
+
+### Timeframe
+Choose the timeframe granularity (**Daily**, **Weekly**, **Monthly **or **Annually**) from the displayed choices, noting that the starting point for the chosen range is the starting date of that range.
+ 
+### Timeframe Sort
+For the **Timeframe** chosen, indicate whether the **Oldest** or **Newest** is to be displayed first in the report.
+
+### Displayed Information
+Choose what information is to be displayed by the report, one of:
+- Timeframe Totals
+- Timeframe Totals + Product Line Items
+- Timeframe Totals + Order Line Items
+- Timeframe Statistics
+
+### Sort Orders By...
+If you chose to display `Timeframe Totals + Product Line Items` or `Timeframe Totals + Order Line Items`, choose the **primary** field on which to sort each timeframe.  The sortable fields depend on which information you chose to display:
+
+![image](https://user-images.githubusercontent.com/2685585/234920158-40899e19-340d-4273-aca8-4a855442b18f.png)
+![image](https://user-images.githubusercontent.com/2685585/234920294-b814f215-9556-4e6f-97ae-d9a8c00020f0.png)
+
+### Then Sort By...
+If you chose to display `Timeframe Totals + Product Line Items` or `Timeframe Totals + Order Line Items`, choose the **secondary** field on which to sort each timeframe.  The sortable fields depend on which information you chose to display.  See the choices above.
 
 ## Generate Report
+Once you've selected the information to be included in the report, this section lets you indicate the output format and contains the button through which you start the report's generation.
+
+### Output Format
+Choose one of:
+- Screen Display (the default).  Displays the results on your display.
+- Print Format.  Displays the results in a printable format.
+- CSV Export. Generates a CSV (Comma-Separated Value) file that you can save for import to a spreadsheet or accounting program.
+
+### Output Order Total Validation Column
+If you've chosen to display `Timeframe Totals + Order Line Items`, this checkbox indicates whether you want to include an additional column that indicates whether an order's total value (as stored in the database) matches the report's calculated value based on the order's `order-total` values also stored.
+
+### Show me the money!
+This section includes a checkbox where you indicate whether (default) or not to open the report's results in a new window.  The choice you make is remembered for your Zen Cart admin session.  Click the `Show me the money!` button to start the report's generation.
