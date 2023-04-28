@@ -1,7 +1,6 @@
 # Report Generation Options
 On initial entry to `Reports :: Sales Report II`, you're presented with the following display:
-![image](https://user-images.githubusercontent.com/2685585/234878835-5f1b79bc-c9c2-4fe4-8405-b83b6edbb568.png)
-
+![image](https://user-images.githubusercontent.com/2685585/235039597-5ea5cf68-6293-4762-847f-707143d46a47.png)
 ## Gather & Filter Data
 In this section of the report-generation options, you identify the filters to be used for the to-be-generated report.
 
@@ -48,7 +47,7 @@ Choose what information is to be displayed by the report, one of:
 - Timeframe Statistics
 
 ### Sort Orders By...
-If you chose to display `Timeframe Totals + Product Line Items` or `Timeframe Totals + Order Line Items`, choose the **primary** field on which to sort each timeframe.  The sortable fields depend on which information you chose to display:
+If you chose to display `Timeframe Totals + Product Line Items` or `Timeframe Totals + Order Line Items`, choose the **primary** field on which to sort each timeframe.  The sortable fields depend on which information you chose to display and, when displaying the `Order Line Items`, whether you've ticked the **Display Customer's Email Address** checkbox:
 
 ![image](https://user-images.githubusercontent.com/2685585/234920158-40899e19-340d-4273-aca8-4a855442b18f.png)
 ![image](https://user-images.githubusercontent.com/2685585/234920294-b814f215-9556-4e6f-97ae-d9a8c00020f0.png)
@@ -67,6 +66,9 @@ Choose one of:
 
 ### Output Order Total Validation Column
 If you've chosen to display `Timeframe Totals + Order Line Items`, this checkbox indicates whether you want to include an additional column that indicates whether an order's total value (as stored in the database) matches the report's calculated value based on the order's `order-total` values also stored.
+
+### Display Customer's Email Address
+If you've chosen to display `Timeframe Totals + Order Line Items`, this checkbox indicates whether you want to include the customer's email address _at the time of the order_ when the report is generated.  Ticking this checkbox also enables you to sort the report by email address.
 
 ### Show me the money!
 This section includes a checkbox where you indicate whether (default) or not to open the report's results in a new window.  The choice you make is remembered for your Zen Cart admin session.  Click the `Show me the money!` button to start the report's generation.
