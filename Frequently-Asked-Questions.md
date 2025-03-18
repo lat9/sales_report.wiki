@@ -21,3 +21,10 @@ You might have to resort to adjusting your search settings.  Break your report i
 Report performance will also depend heavily on the power of your server.  If you bought that shared hosting package because it cost $5/month, don't expect to get any processor priority.  Remember, you get what you pay for.
 
 Finally, you may have to just accept the lag and wait for the report.  In this case, be sure to ramp up the timeout period on your browser, to ensure the report can complete and return the results.
+
+## How Do I Get Orders' Country and State Displayed?
+Starting with v4.0.2 of the report, there's now a definition within the report's language file to enable this data to display: `DISPLAY_COUNTRY_AND_STATE`. Your site can override the setting's default (`(bool)false`) to enable that display via the creation of a `.php` file present in the admin's `/includes/extra_datafiles` subdirectory; that file should contain:
+```php
+define('DISPLAY_COUNTRY_AND_STATE', true);  //- Enable Sales Report II to display the country/state columns
+```
+Note that the country and state fields are displayed _only when_ the **Displayed Information** is selected as **+ Order Line Items**.
