@@ -23,6 +23,8 @@ Report performance will also depend heavily on the power of your server.  If you
 Finally, you may have to just accept the lag and wait for the report.  In this case, be sure to ramp up the timeout period on your browser, to ensure the report can complete and return the results.
 
 ## How Do I Get Orders' Country and State Displayed?
+Since v3.5.0 of the report, you could edit the base report (either `stats_sales_report.php` or `stats_sales_report2.php`) directly to change the `$show_country_and_state` variable to `true`.
+
 Starting with v4.0.2 of the report, there's now a definition within the report's language file to enable this data to display: `DISPLAY_COUNTRY_AND_STATE`. Your site can override the setting's default (`(bool)false`) to enable that display via the creation of a `.php` file present in the admin's `/includes/extra_datafiles` subdirectory; that file should contain:
 ```php
 define('DISPLAY_COUNTRY_AND_STATE', true);  //- Enable Sales Report II to display the country/state columns
